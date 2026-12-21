@@ -3,7 +3,7 @@ title: Meeting Memo Sample
 summary: A sample memorandum for DepEd meetings and official school communications.
 show_date: true
 date: 2026-10-23
-draft: false
+draft: true
 categories: Links
 tags:
   - memo
