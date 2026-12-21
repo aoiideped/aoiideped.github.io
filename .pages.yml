@@ -1,0 +1,323 @@
+media:
+  - name: images
+    label: Images
+    input: assets/media/
+    output: /
+
+content:
+  - name: blog
+    label: Blog
+    type: collection
+    path: content/post
+    format: yaml-frontmatter
+    filename: "{primary}/index.md"
+
+    fields:
+      - name: title
+        label: Title
+        type: string
+
+      - name: subtitle
+        label: Subtitle
+        type: string
+
+      - name: summary
+        label: Summary
+        type: string
+
+      - name: date
+        label: Date
+        type: date
+
+      - name: lastmod
+        label: Last Modified
+        type: date
+
+      - name: categories
+        label: Categories
+        type: select
+        options:
+          values: [Posts, Links, Slides, Others]
+        default: Posts
+
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+
+      - name: authors
+        label: authors
+        type: string
+        list: true
+        default: admin
+
+      - name: draft
+        label: Draft
+        type: boolean
+        default: true
+
+      - name: featured
+        label: Featured
+        type: boolean
+        default: false
+
+      - name: image
+        type: object
+        fields:
+          - name: caption
+            type: string
+          - name: focal_point
+            type: string
+            default: Smart
+          - name: placement
+            type: number
+            default: 2
+          - name: preview_only
+            type: boolean
+            default: true
+
+
+      - name: _build
+        label: Build Settings
+        type: object
+        fields:
+          - name: render
+            label: Render
+            type: select
+            options:
+              values:
+                - name: always
+                  label: Always
+                - name: never
+                  label: Never
+            default: always
+
+          - name: list
+            label: List
+            type: select
+            options:
+              values:
+                - name: always
+                  label: Always
+                - name: never
+                  label: Never
+            default: always
+
+
+      - name: body
+        label: Content
+        type: rich-text
+
+
+  - name: links
+    label: Links
+    type: collection
+    path: content/links
+    format: yaml-frontmatter
+    filename: "{primary}/index.md"
+
+    fields:
+      - name: title
+        label: Title
+        type: string
+
+      - name: summary
+        label: Summary
+        type: string
+
+      - name: show_date
+        label: Show Date
+        type: boolean
+        default: true
+
+      - name: date
+        label: Date
+        type: date
+
+      - name: draft
+        label: Draft
+        type: boolean
+        default: false
+
+      - name: categories
+        label: Categories
+        type: select
+        options:
+          values: [Posts, Links, Slides, Others]
+        default: Links
+
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+
+      - name: external_link
+        label: External Link
+        type: string
+
+      - name: links
+        label: Links
+        type: object
+        list: true
+        fields:
+          - name: url
+            label: URL
+            type: string
+
+          - name: name
+            label: Name
+            type: string
+
+          - name: icon_pack
+            label: Icon Pack
+            type: string
+            default: fas
+
+          - name: icon
+            label: Icon
+            type: string
+            default: desktop
+
+
+      - name: _build
+        label: Build Settings
+        type: object
+        fields:
+          - name: render
+            label: Render
+            type: select
+            options:
+              values:
+                - name: always
+                  label: Always
+                - name: never
+                  label: Never
+            default: always
+
+          - name: list
+            label: List
+            type: select
+            options:
+              values:
+                - name: always
+                  label: Always
+                - name: never
+                  label: Never
+            default: always
+
+
+      - name: body
+        label: Content
+        type: rich-text
+
+
+  - name: slides
+    label: Slides
+    type: collection
+    path: content/slides
+    format: yaml-frontmatter
+    filename: "{primary}/index.md"
+
+    fields:
+      - name: title
+        label: Title
+        type: string
+
+      - name: summary
+        label: Summary
+        type: string
+
+      - name: date
+        label: Date
+        type: date
+
+      - name: categories
+        label: Categories
+        type: select
+        options:
+          values: [Posts, Links, Slides, Others]
+        default: Slides
+
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+
+      - name: authors
+        label: authors
+        type: string
+        list: true
+        default: admin
+
+      - name: draft
+        label: Draft
+        type: boolean
+        default: true
+
+      - name: slides
+        label: Slides Settings
+        type: object
+        fields:
+          - name: theme
+            label: Theme
+            type: string
+            default: black
+
+          - name: highlight_style
+            label: Highlight Style
+            type: string
+            default: dracula
+
+
+      - name: _build
+        label: Build Settings
+        type: object
+        fields:
+          - name: render
+            label: Render
+            type: select
+            options:
+              values:
+                - name: always
+                  label: Always
+                - name: never
+                  label: Never
+            default: always
+
+          - name: list
+            label: List
+            type: select
+            options:
+              values:
+                - name: always
+                  label: Always
+                - name: never
+                  label: Never
+            default: always
+
+          
+      - name: body
+        label: Content
+        type: rich-text
+
+
+  - name: tags
+    label: Tags
+    type: collection
+    path: content/tags
+    format: yaml-frontmatter
+    filename: "{primary}/_index.md"
+
+    fields:
+      - name: title
+        label: Title
+        type: string
+
+      - name: slug
+        label: Slug
+        type: string
+
+      - name: view
+        label: View
+        type: number
+        default: 3
