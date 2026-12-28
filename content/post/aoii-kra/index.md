@@ -21,6 +21,11 @@ _build:
   list: always
 ---
 
+* [1. Personnel Administration](#1-personnel-administration)
+* [2. Property Custodianship](#2-property-custodianship)
+* [3. General Administrative Support](#3-general-administrative-support)
+* [4. Financial Management](#4-financial-management)
+
 {{< gallery album="aoii-kra" >}}
 
 ### 1. Personnel Administration
