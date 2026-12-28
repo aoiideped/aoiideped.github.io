@@ -19,7 +19,18 @@ image:
 _build:
   render: always
   list: always
+links:
+  - url: https://www.facebook.com/share/p/1CwP5vn1Nk/
+    name: Source
+    icon_pack: fab
+    icon: facebook
 ---
+
+{{% callout note %}}
+All credit to Ma'am Mary Grace Villanueva!
+{{% /callout %}}
+
+
 * [PART I – Purpose, Scope and Operating Principles](/2026-deped-school-based-non-teaching-positions/#gallery-2026-deped-school-based-non-teaching-positions-2)
 * [PART II – Universal School Operating System for Non-Teaching Personnel](/2026-deped-school-based-non-teaching-positions/#gallery-2026-deped-school-based-non-teaching-positions-3)
 * [PART III – Administrative Officer II: Expanded School Operations](/2026-deped-school-based-non-teaching-positions/#gallery-2026-deped-school-based-non-teaching-positions-5)
