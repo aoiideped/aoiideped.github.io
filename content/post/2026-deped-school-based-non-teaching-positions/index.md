@@ -14,7 +14,7 @@ tags:
   - resources
 authors:
   - admin
-draft: true
+draft: false
 featured: false
 image:
   focal_point: Smart
