@@ -7,9 +7,9 @@ type: landing
 sections:
   - block: hero
     content:
-      title: Welcome to my blog 
+      title: Welcome to my AOII DepEd blog 
       text: |-
-        **A collection of notes, tips, tricks, and learnings.**
+        **A collection of notes, tips, tricks, learnings, and failures.**
 
         Check out recent posts below or choose a [topic](/topics/) to explore ✨
     design:
