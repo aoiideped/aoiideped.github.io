@@ -1,11 +1,7 @@
 ---
 title: 2026 DepEd School-Based Non-Teaching Positions
-subtitle: >-
-  Expanded Operations, Expected Outputs, Reporting, Document Retention and
-  Program Support Manual.
-summary: >-
-  Expanded Operations, Expected Outputs, Reporting, Document Retention and
-  Program Support Manual.
+subtitle: Expanded Operations, Expected Outputs, Reporting, Document Retention and Program Support Manual.
+summary: Expanded Operations, Expected Outputs, Reporting, Document Retention and Program Support Manual.
 date: 2026-12-28
 lastmod: 2026-12-28
 categories: Posts
