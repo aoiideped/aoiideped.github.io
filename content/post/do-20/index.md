@@ -1,16 +1,12 @@
 ---
-title: DO 20
-subtitle: >-
-  Guidelines on the Recruitment, Selection, and Appointment to Higher Teaching
-  Positions.
-summary: >-
-  Guidelines on the Recruitment, Selection, and Appointment to Higher Teaching
-  Positions.
+title: "DO 020, s. 2024"
+subtitle: "Guidelines on the Recruitment, Selection, and Appointment to Higher Teaching Positions."
+summary: "Guidelines on the Recruitment, Selection, and Appointment to Higher Teaching Positions."
 date: 2026-12-28
 lastmod: 2026-12-28
 categories: Posts
 tags:
-  - G
+  - guide
 authors:
   - admin
 draft: false
