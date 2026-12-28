@@ -1,7 +1,11 @@
 ---
-title: "DO 020, s. 2024"
-subtitle: "Guidelines on the Recruitment, Selection, and Appointment to Higher Teaching Positions."
-summary: "Guidelines on the Recruitment, Selection, and Appointment to Higher Teaching Positions."
+title: DO 020, s. 2024
+subtitle: >-
+  Guidelines on the Recruitment, Selection, and Appointment to Higher Teaching
+  Positions.
+summary: >-
+  Guidelines on the Recruitment, Selection, and Appointment to Higher Teaching
+  Positions.
 date: 2026-12-28
 lastmod: 2026-12-28
 categories: Posts
@@ -19,6 +23,7 @@ _build:
   render: always
   list: always
 ---
-* [Requirements](/)  
+* [Get Started](/do-020-s.-2024/#gallery-do-20-1)
+* [Requirements](/do-020-s.-2024/#gallery-do-20-10)  
 
 {{< gallery album="do-20" >}}
