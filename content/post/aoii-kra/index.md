@@ -21,7 +21,7 @@ _build:
   list: always
 ---
 
-{{< gallery album="aoii kra" >}}
+{{< gallery album="aoii-kra" >}}
 
 ### 1. Personnel Administration
 
