@@ -1,0 +1,28 @@
+---
+title: DO 20
+subtitle: >-
+  Guidelines on the Recruitment, Selection, and Appointment to Higher Teaching
+  Positions.
+summary: >-
+  Guidelines on the Recruitment, Selection, and Appointment to Higher Teaching
+  Positions.
+date: 2026-12-28
+lastmod: 2026-12-28
+categories: Posts
+tags:
+  - G
+authors:
+  - admin
+draft: false
+featured: false
+image:
+  focal_point: Smart
+  placement: 2
+  preview_only: true
+_build:
+  render: always
+  list: always
+---
+* [Requirements](/)
+
+{{< gallery album="do-20" >}}
