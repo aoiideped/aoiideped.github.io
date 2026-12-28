@@ -21,29 +21,10 @@ _build:
   list: always
 ---
 
-* [Understanding MOOE & Liquidation](#gallery-mooe-liquidation-slides-3)
-  * [What is MOOE?](#gallery-mooe-liquidation-slides-3)
-  * [What is Liquidation?](#gallery-mooe-liquidation-slides-5)
-  * [Why is Proper Liquidation Important?](#gallery-mooe-liquidation-slides-6)
-  * [Basic Liquidation Cycle](#gallery-mooe-liquidation-slides-7)
-* [Fundamental Principles Governing Financial Transactions (Sec. 4, PD No. 1445)](#gallery-mooe-liquidation-slides-8)
-* [Documentary Requirements for Common Government Transactions](#gallery-mooe-liquidation-slides-10)
-  * [Utility Expenses (Electric / Water Bills)](#gallery-mooe-liquidation-slides-10)
-  * [Travel Claims](#gallery-mooe-liquidation-slides-10)
-  * [Communication Allowance](#gallery-mooe-liquidation-slides-11)
-  * [Procurement of Supplies (Goods) Outside DBM](#gallery-mooe-liquidation-slides-12)
-  * [Wages – Utility / Watchman](#gallery-mooe-liquidation-slides-13)
-  * [Wages – Security Guard (Agency Procured)](#gallery-mooe-liquidation-slides-14)
-  * [Training Expenses (Registration Fee)](#gallery-mooe-liquidation-slides-14)
-  * [Reimbursement for Gasoline Expenses (Govt Vehicle)](#gallery-mooe-liquidation-slides-15)
-  * [Rental of Equipment (Sound System) – SVP](#gallery-mooe-liquidation-slides-15)
-  * [Van Rental](#gallery-mooe-liquidation-slides-16)
-  * [Minor Repair – SVP (Infra Project: Materials + Labor)](#gallery-mooe-liquidation-slides-16)
-  * [Professional Fee (Land Survey)](#gallery-mooe-liquidation-slides-18)
-  * [Minor Repairs (Equipment) – SVP](#gallery-mooe-liquidation-slides-19)
-* [Key Supporting Documents](#gallery-mooe-liquidation-slides-20)
-* [Document Review Checklist](#gallery-mooe-liquidation-slides-21)
-* [Common Problems in MOOE Liquidation](#gallery-mooe-liquidation-slides-22)
+* [1. Personnel Administration](#1-personnel-administration)
+* [2. Property Custodianship](#2-property-custodianship)
+* [3. General Administrative Support](#3-general-administrative-support)
+* [4. Financial Management](#4-financial-management)
 
 {{< gallery album="aoii-kra" >}}
 
