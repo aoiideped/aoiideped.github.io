@@ -6,7 +6,7 @@ date: 2026-11-03
 draft: false
 categories: Links
 tags:
-  - guide
+  - guides
 external_link: https://www.coa.gov.ph/issuances/manuals/
 links:
   - url: https://www.coa.gov.ph/issuances/manuals/#110-2143-national-government-agencies-ngas

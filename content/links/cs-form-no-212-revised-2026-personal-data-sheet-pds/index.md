@@ -8,7 +8,7 @@ categories:
   - Links
 tags:
   - pds
-  - guide
+  - guides
   - pdf
 external_link: https://csc.gov.ph/downloads/category/540-csc-form-212-revised-2026-personal-data-sheet?download=3404:cs-form-no-212-revised-2026-personal-data-sheet
 links:

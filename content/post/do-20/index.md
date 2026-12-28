@@ -10,7 +10,7 @@ date: 2026-12-28
 lastmod: 2026-12-28
 categories: Posts
 tags:
-  - guide
+  - guides
 authors:
   - admin
 draft: false

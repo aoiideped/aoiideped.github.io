@@ -6,7 +6,7 @@ date: 2026-12-28
 draft: false
 categories: Links
 tags:
-  - guide
+  - guides
 external_link: https://sites.google.com/site/cashsectionldn/home
 links:
   - url: https://sites.google.com/site/cashsectionldn/home#h.sc4p3g1vi09t

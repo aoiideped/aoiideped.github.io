@@ -9,8 +9,8 @@ draft: false
 categories: Links
 tags:
   - resources
-  - guide
-  - community
+  - guides
+  - communities
 external_link: https://www.facebook.com/groups/1172407745244153
 links:
   - url: https://drive.google.com/drive/folders/10efbO6YTddafPrjJhg7wocCHGjkAQXfg
