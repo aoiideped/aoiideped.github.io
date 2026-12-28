@@ -29,7 +29,7 @@ graph TD;
 
 ### 1. Step Increment
 
-Refer below [How to know if someone is qualified for step increment](how-to-know-if-someone-is-qualified-for-step-increment).
+Refer below [How to know if someone is qualified for step increment](#how-to-know-if-someone-is-qualified-for-step-increment).
 
 ### 2. Salary Integration
 
@@ -64,8 +64,8 @@ At the start of the year, you must check all qualified employees for step increm
 | 2025 | 7th            |
 | 2028 | 8th            |
 
-3. In 2026, it should be at 7th step. Cross check their Basic pay and the [Salary tranch for 2026](https://aoii.blog/eo-64/#gallery-eo-64-5) below.
-4. If they match it is updated. For this example their basic pay 37,904 is match with the [2026 3rd tranch step 7](https://aoii.blog/eo-64/#gallery-eo-64-5)) 37,904.
+3. In 2026, it should be at 7th step. Cross check their Basic pay and the [Salary tranch for 2026](/eo-64/#gallery-eo-64-5) below.
+4. If they match it is updated. For this example their basic pay 37,904 is match with the [2026 3rd tranch step 7](/eo-64/#gallery-eo-64-5) 37,904.
 
 ## Tranches
 
