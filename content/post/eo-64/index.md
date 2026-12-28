@@ -69,9 +69,9 @@ At the start of the year, you must check all qualified employees for step increm
 
 ## Tranches
 
-1. [1st 2024](https://aoii.blog/eo-64/#gallery-eo-64-3)
-2. [2nd 2025](https://aoii.blog/eo-64/#gallery-eo-64-4)
-3. [3rd 2026](https://aoii.blog/eo-64/#gallery-eo-64-5)
-4. [4th 2027](https://aoii.blog/eo-64/#gallery-eo-64-6)
+1. [1st 2024](/eo-64/#gallery-eo-64-3)
+2. [2nd 2025](/eo-64/#gallery-eo-64-4)
+3. [3rd 2026](/eo-64/#gallery-eo-64-5)
+4. [4th 2027](/eo-64/#gallery-eo-64-6)
 
 {{< gallery album="eo-64" >}}
